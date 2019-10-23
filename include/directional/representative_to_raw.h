@@ -25,7 +25,7 @@ namespace directional
   //  N:              the degree of the field.
   // Output:
   //  raw:            #F by 3*N matrix with all N explicit vectors of each directional. Each row is arranged xyzxyzxyz of vectors in counterclockwise order.
-  IGL_INLINE void representative_to_raw(const Eigen::MatrixXd& normals,
+  inline void representative_to_raw(const Eigen::MatrixXd& normals,
                                         const Eigen::MatrixXd& representative,
                                         const int N,
                                         Eigen::MatrixXd& raw)
@@ -45,7 +45,7 @@ namespace directional
   }
   
   ///version that accepts (V,F) instead of normals
-  IGL_INLINE void representative_to_raw(const Eigen::MatrixXd& V,
+  inline void representative_to_raw(const Eigen::MatrixXd& V,
                                         const Eigen::MatrixXi& F,
                                         const Eigen::MatrixXd& representative,
                                         const int N,
@@ -57,6 +57,7 @@ namespace directional
   }
   
 }
+
 /*
 #ifdef IGL_STATIC_LIBRARY
 // Explicit template instantiation
