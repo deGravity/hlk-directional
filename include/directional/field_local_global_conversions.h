@@ -57,9 +57,8 @@ Eigen::PlainObjectBase<DerivedG>& global);
 };
 
 
-#ifndef IGL_STATIC_LIBRARY
+#ifdef IGL_STATIC_LIBRARY
 #include "field_local_global_conversions.cpp"
 #endif
-
 
 #endif /* defined(IGL_FIELD_LOCAL_GLOBAL_CONVERSIONS) */

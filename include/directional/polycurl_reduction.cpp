@@ -221,7 +221,7 @@ IGL_INLINE void directional::PolyCurlReductionSolverData::makeFieldCCW(Eigen::Ma
 IGL_INLINE void directional::PolyCurlReductionSolverData::initializeOriginalVariable(const Eigen::MatrixXd& original_field)
 {
   Eigen::MatrixXd sol2D;
-  Eigen::MatrixXd sol3D = original_field.cast<double>();
+  Eigen::MatrixXd sol3D = original_field;
   makeFieldCCW(sol3D);
   igl::global2local(B1, B2, sol3D, sol2D);
   xOriginal.setZero(numVariables);

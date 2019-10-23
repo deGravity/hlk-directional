@@ -9,6 +9,7 @@
 
 #include <Eigen/Core>
 
+#include <igl/jet.h>
 
 //This file contains the default libdirectional visualization paradigms
 namespace directional
@@ -67,10 +68,10 @@ namespace directional
     Eigen::MatrixXd fullColors;
     Eigen::VectorXd NList(2*N);
     for (int i=0;i<N;i++){
-      NList(i)=-N+i;
-      NList(N+i)=i+1;
+      NList(i)=N-i;
+      NList(N+i)=-i-1;
     }
-    igl::jet(-NList,true,fullColors);
+    igl::jet(NList,true,fullColors);
     return fullColors;
   }
   
