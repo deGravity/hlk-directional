@@ -17,7 +17,7 @@
 #include <igl/per_face_normals.h>
 #include <igl/parallel_transport_angles.h>
 #include <directional/dual_cycles.h>
-
+#include <igl/PI.h>
 
 namespace directional
 {

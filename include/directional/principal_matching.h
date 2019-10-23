@@ -15,6 +15,7 @@
 #include <igl/local_basis.h>
 #include <igl/edge_topology.h>
 #include <directional/representative_to_raw.h>
+#include <igl/PI.h>
 
 namespace directional
 {
