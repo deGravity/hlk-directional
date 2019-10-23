@@ -13,7 +13,6 @@
 #include <igl/barycenter.h>
 #include <igl/per_face_normals.h>
 #include <igl/avg_edge_length.h>
-#include <igl/jet.h>
 #include <directional/visualization_schemes.h>
 #include <directional/representative_to_raw.h>
 #include <directional/point_spheres.h>
