@@ -9,6 +9,7 @@
 #define DIRECTIONAL_SETUP_PARAMETERIZATION_H
 
 #include <queue>
+#include <set>
 #include <vector>
 #include <cmath>
 #include <Eigen/Core>
