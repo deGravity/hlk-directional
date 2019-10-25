@@ -35,7 +35,6 @@ namespace directional {
   // Outputs:
   //   cuts             #F by 3 list of boolean flags, indicating the edges that need to be cut
   //                    (has 1 at the face edges that are to be cut, 0 otherwise)
-  //
   IGL_INLINE void cut_mesh_with_singularities(const Eigen::MatrixXd &V,
                                               const Eigen::MatrixXi &F,
                                               const std::vector<std::vector<int> >& VF,
@@ -55,7 +54,7 @@ namespace directional {
 };
 
 
-#ifndef IGL_STATIC_LIBRARY
+#ifdef IGL_STATIC_LIBRARY
 #include "cut_mesh_with_singularities.cpp"
 #endif
 

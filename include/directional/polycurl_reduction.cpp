@@ -551,12 +551,14 @@ IGL_INLINE void directional::PolyCurlReductionSolver::solveGaussNewton(polycurl_
     if((data.residuals.array() == std::numeric_limits<double>::infinity()).any())
     {
       std::cerr<<"PolyCurlReductionSolver -- residuals: got infinity somewhere"<<std::endl;
-      exit(1);
+      return;
+      //exit(1);
     };
     if((data.residuals.array() != data.residuals.array()).any())
     {
       std::cerr<<"PolyCurlReductionSolver -- residuals: got infinity somewhere"<<std::endl;
-      exit(1);
+      return;
+      //exit(1);
     };
 
     converged = false;
