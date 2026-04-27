@@ -54,7 +54,7 @@ namespace directional
         using namespace Eigen;
         using namespace std;
 
-        VectorXd cycleNewCurvature = cycleIndices.cast<double>() * (2.0 * igl::PI / (double)N);
+        VectorXd cycleNewCurvature = cycleIndices.cast<double>() * (2.0 * M_PI / (double)N);
 
         double a = sqrt(1 + lambda);
         VectorXd y = lambda / a * targetCurvature;
@@ -106,7 +106,7 @@ namespace directional
     using namespace Eigen;
     using namespace std;
     
-    VectorXd cycleNewCurvature = cycleIndices.cast<double>()*(2.0*igl::PI/(double)N);
+    VectorXd cycleNewCurvature = cycleIndices.cast<double>()*(2.0*M_PI/(double)N);
     
     //Initialize solver if never before
     if (!ldltSolver.rows()) {
